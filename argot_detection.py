@@ -1,16 +1,23 @@
+"""Argot detection is planned. This module currently exposes clear stubs.
+
+A future implementation should use a configurable slang vocabulary, context
+features, and an explicit confidence score rather than returning unvalidated
+matches.
+"""
+
+
 def data_collection(filepath):
-    return
+    return []
+
 
 def is_argot(word):
-    return
+    raise NotImplementedError("Argot detection is not implemented yet")
+
+
 def detection_process(word):
-    return
+    raise NotImplementedError("Argot detection is not implemented yet")
+
+
 def text_processing(filepath):
-    file = open(filepath, 'r')
-    lines = file.readlines
-    argot_detect = []
-    for line in lines:
-        words = line.split()
-        for word in words:
-            argot_detect.append(word)
-    return argot_detect
+    with open(filepath, "r", encoding="utf-8") as poem:
+        return poem.read().split()
