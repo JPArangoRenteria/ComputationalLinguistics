@@ -1,0 +1,7 @@
+language,family,lemma,period,category,features,form,gloss,cognate_set,notes,source
+Latin,Italic (Romance ancestor),amare,Classical Latin,verb,person=1;number=singular;tense=present;mood=indicative,amō,I love,LOVE-VERB,Latin first-person singular present; macron marks vowel length.,Reference form; verify against a chosen grammar
+Old French,Romance,amer,Old French,verb,person=1;number=singular;tense=present;mood=indicative,aim,I love,LOVE-VERB,Illustrative historical form; spelling and dialect vary.,Historical sample placeholder; replace with cited edition
+French,Romance,aimer,Modern French,verb,person=1;number=singular;tense=present;mood=indicative,aime,I love,LOVE-VERB,Modern written form; subject pronoun normally expressed.,Reference form; verify against a chosen grammar
+Old English,Germanic,lufian,Old English,verb,person=1;number=singular;tense=present;mood=indicative,lufie,I love,LOVE-VERB,Illustrative Old English form; dialect and manuscript spelling vary.,Historical sample placeholder; replace with cited edition
+Middle English,Germanic,loven,Middle English,verb,person=1;number=singular;tense=present;mood=indicative,love,I love,LOVE-VERB,Middle English spelling varied by region and period.,Historical sample placeholder; replace with cited edition
+English,Germanic,love,Modern English,verb,person=1;number=singular;tense=present;mood=indicative,love,I love,LOVE-VERB,Modern base form; agreement is not marked on first/second person singular.,Reference form; verify against a chosen grammar
